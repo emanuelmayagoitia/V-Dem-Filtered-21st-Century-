@@ -1,0 +1,1093 @@
+"country_name","country_text_id","year","v2x_libdem","v2x_regime","v2x_category"
+"Sweden","SWE",2000,0.876,3,0
+"Sweden","SWE",2001,0.876,3,0
+"Sweden","SWE",2002,0.876,3,0
+"Sweden","SWE",2003,0.877,3,0
+"Sweden","SWE",2004,0.877,3,0
+"Sweden","SWE",2005,0.877,3,0
+"Sweden","SWE",2006,0.879,3,0
+"Sweden","SWE",2007,0.881,3,0
+"Sweden","SWE",2008,0.881,3,0
+"Sweden","SWE",2009,0.881,3,0
+"Sweden","SWE",2010,0.881,3,0
+"Sweden","SWE",2011,0.881,3,0
+"Sweden","SWE",2012,0.886,3,0
+"Sweden","SWE",2013,0.885,3,0
+"Sweden","SWE",2014,0.885,3,0
+"Sweden","SWE",2015,0.881,3,0
+"Sweden","SWE",2016,0.88,3,0
+"Sweden","SWE",2017,0.88,3,0
+"Sweden","SWE",2018,0.875,3,0
+"Sweden","SWE",2019,0.866,3,0
+"Sweden","SWE",2020,0.868,3,0
+"Sweden","SWE",2021,0.866,3,0
+"Sweden","SWE",2022,0.861,3,0
+"Sweden","SWE",2023,0.849,3,0
+"Sweden","SWE",2024,0.846,3,0
+"Sweden","SWE",2025,0.853,3,0
+"Switzerland","CHE",2000,0.836,3,0
+"Switzerland","CHE",2001,0.836,3,0
+"Switzerland","CHE",2002,0.837,3,0
+"Switzerland","CHE",2003,0.841,3,0
+"Switzerland","CHE",2004,0.841,3,0
+"Switzerland","CHE",2005,0.841,3,0
+"Switzerland","CHE",2006,0.841,3,0
+"Switzerland","CHE",2007,0.842,3,0
+"Switzerland","CHE",2008,0.85,3,0
+"Switzerland","CHE",2009,0.85,3,0
+"Switzerland","CHE",2010,0.85,3,0
+"Switzerland","CHE",2011,0.852,3,0
+"Switzerland","CHE",2012,0.862,3,0
+"Switzerland","CHE",2013,0.861,3,0
+"Switzerland","CHE",2014,0.861,3,0
+"Switzerland","CHE",2015,0.858,3,0
+"Switzerland","CHE",2016,0.857,3,0
+"Switzerland","CHE",2017,0.86,3,0
+"Switzerland","CHE",2018,0.86,3,0
+"Switzerland","CHE",2019,0.86,3,0
+"Switzerland","CHE",2020,0.856,3,0
+"Switzerland","CHE",2021,0.851,3,0
+"Switzerland","CHE",2022,0.848,3,0
+"Switzerland","CHE",2023,0.838,3,0
+"Switzerland","CHE",2024,0.843,3,0
+"Switzerland","CHE",2025,0.843,3,0
+"Ghana","GHA",2000,0.57,2,1
+"Ghana","GHA",2001,0.622,2,1
+"Ghana","GHA",2002,0.629,2,1
+"Ghana","GHA",2003,0.631,3,1
+"Ghana","GHA",2004,0.635,3,1
+"Ghana","GHA",2005,0.634,3,1
+"Ghana","GHA",2006,0.634,3,1
+"Ghana","GHA",2007,0.636,3,1
+"Ghana","GHA",2008,0.632,3,1
+"Ghana","GHA",2009,0.652,3,1
+"Ghana","GHA",2010,0.663,3,1
+"Ghana","GHA",2011,0.663,3,1
+"Ghana","GHA",2012,0.661,3,1
+"Ghana","GHA",2013,0.635,3,1
+"Ghana","GHA",2014,0.63,3,1
+"Ghana","GHA",2015,0.631,2,1
+"Ghana","GHA",2016,0.61,2,1
+"Ghana","GHA",2017,0.628,2,1
+"Ghana","GHA",2018,0.623,2,1
+"Ghana","GHA",2019,0.606,2,1
+"Ghana","GHA",2020,0.604,2,1
+"Ghana","GHA",2021,0.554,2,1
+"Ghana","GHA",2022,0.559,2,1
+"Ghana","GHA",2023,0.555,2,1
+"Ghana","GHA",2024,0.56,2,1
+"Ghana","GHA",2025,0.606,2,1
+"South Africa","ZAF",2000,0.629,3,0
+"South Africa","ZAF",2001,0.629,3,0
+"South Africa","ZAF",2002,0.629,3,0
+"South Africa","ZAF",2003,0.629,3,0
+"South Africa","ZAF",2004,0.649,3,0
+"South Africa","ZAF",2005,0.658,3,0
+"South Africa","ZAF",2006,0.661,3,0
+"South Africa","ZAF",2007,0.662,3,0
+"South Africa","ZAF",2008,0.657,3,0
+"South Africa","ZAF",2009,0.656,3,0
+"South Africa","ZAF",2010,0.666,3,0
+"South Africa","ZAF",2011,0.666,3,0
+"South Africa","ZAF",2012,0.668,3,0
+"South Africa","ZAF",2013,0.65,2,0
+"South Africa","ZAF",2014,0.641,2,0
+"South Africa","ZAF",2015,0.649,2,0
+"South Africa","ZAF",2016,0.645,2,0
+"South Africa","ZAF",2017,0.626,2,0
+"South Africa","ZAF",2018,0.64,2,0
+"South Africa","ZAF",2019,0.623,2,0
+"South Africa","ZAF",2020,0.604,2,0
+"South Africa","ZAF",2021,0.609,2,0
+"South Africa","ZAF",2022,0.61,2,0
+"South Africa","ZAF",2023,0.602,2,0
+"South Africa","ZAF",2024,0.648,2,0
+"South Africa","ZAF",2025,0.633,2,0
+"Japan","JPN",2000,0.762,3,1
+"Japan","JPN",2001,0.762,3,1
+"Japan","JPN",2002,0.762,3,1
+"Japan","JPN",2003,0.762,3,1
+"Japan","JPN",2004,0.763,3,1
+"Japan","JPN",2005,0.766,3,1
+"Japan","JPN",2006,0.773,3,1
+"Japan","JPN",2007,0.773,3,1
+"Japan","JPN",2008,0.772,3,1
+"Japan","JPN",2009,0.779,3,1
+"Japan","JPN",2010,0.778,3,1
+"Japan","JPN",2011,0.778,3,1
+"Japan","JPN",2012,0.774,3,1
+"Japan","JPN",2013,0.741,3,1
+"Japan","JPN",2014,0.739,3,1
+"Japan","JPN",2015,0.74,3,1
+"Japan","JPN",2016,0.74,3,1
+"Japan","JPN",2017,0.744,3,1
+"Japan","JPN",2018,0.755,3,1
+"Japan","JPN",2019,0.753,3,1
+"Japan","JPN",2020,0.742,3,1
+"Japan","JPN",2021,0.736,3,1
+"Japan","JPN",2022,0.738,3,1
+"Japan","JPN",2023,0.745,3,1
+"Japan","JPN",2024,0.737,3,1
+"Japan","JPN",2025,0.734,3,1
+"Poland","POL",2000,0.8,3,0
+"Poland","POL",2001,0.806,3,0
+"Poland","POL",2002,0.813,3,0
+"Poland","POL",2003,0.813,3,0
+"Poland","POL",2004,0.813,3,0
+"Poland","POL",2005,0.815,3,0
+"Poland","POL",2006,0.807,3,0
+"Poland","POL",2007,0.803,3,0
+"Poland","POL",2008,0.825,3,0
+"Poland","POL",2009,0.825,3,0
+"Poland","POL",2010,0.827,3,0
+"Poland","POL",2011,0.827,3,0
+"Poland","POL",2012,0.825,3,0
+"Poland","POL",2013,0.821,3,0
+"Poland","POL",2014,0.812,3,0
+"Poland","POL",2015,0.775,3,0
+"Poland","POL",2016,0.598,2,0
+"Poland","POL",2017,0.542,2,0
+"Poland","POL",2018,0.524,2,0
+"Poland","POL",2019,0.505,2,0
+"Poland","POL",2020,0.45,2,0
+"Poland","POL",2021,0.424,2,0
+"Poland","POL",2022,0.417,2,0
+"Poland","POL",2023,0.457,2,0
+"Poland","POL",2024,0.613,2,0
+"Poland","POL",2025,0.645,2,0
+"United States of America","USA",2000,0.808,3,1
+"United States of America","USA",2001,0.769,3,1
+"United States of America","USA",2002,0.769,3,1
+"United States of America","USA",2003,0.798,3,1
+"United States of America","USA",2004,0.799,3,1
+"United States of America","USA",2005,0.794,3,1
+"United States of America","USA",2006,0.801,3,1
+"United States of America","USA",2007,0.84,3,1
+"United States of America","USA",2008,0.845,3,1
+"United States of America","USA",2009,0.848,3,1
+"United States of America","USA",2010,0.848,3,1
+"United States of America","USA",2011,0.845,3,1
+"United States of America","USA",2012,0.842,3,1
+"United States of America","USA",2013,0.852,3,1
+"United States of America","USA",2014,0.848,3,1
+"United States of America","USA",2015,0.848,3,1
+"United States of America","USA",2016,0.83,3,1
+"United States of America","USA",2017,0.749,3,1
+"United States of America","USA",2018,0.739,3,1
+"United States of America","USA",2019,0.74,3,1
+"United States of America","USA",2020,0.734,3,1
+"United States of America","USA",2021,0.756,3,1
+"United States of America","USA",2022,0.769,3,1
+"United States of America","USA",2023,0.789,3,1
+"United States of America","USA",2024,0.751,3,1
+"United States of America","USA",2025,0.571,2,1
+"Portugal","PRT",2000,0.813,3,0
+"Portugal","PRT",2001,0.816,3,0
+"Portugal","PRT",2002,0.821,3,0
+"Portugal","PRT",2003,0.821,3,0
+"Portugal","PRT",2004,0.821,3,0
+"Portugal","PRT",2005,0.835,3,0
+"Portugal","PRT",2006,0.839,3,0
+"Portugal","PRT",2007,0.839,3,0
+"Portugal","PRT",2008,0.839,3,0
+"Portugal","PRT",2009,0.838,3,0
+"Portugal","PRT",2010,0.838,3,0
+"Portugal","PRT",2011,0.829,3,0
+"Portugal","PRT",2012,0.83,3,0
+"Portugal","PRT",2013,0.829,3,0
+"Portugal","PRT",2014,0.829,3,0
+"Portugal","PRT",2015,0.829,3,0
+"Portugal","PRT",2016,0.83,3,0
+"Portugal","PRT",2017,0.848,3,0
+"Portugal","PRT",2018,0.849,3,0
+"Portugal","PRT",2019,0.82,3,0
+"Portugal","PRT",2020,0.806,3,0
+"Portugal","PRT",2021,0.81,3,0
+"Portugal","PRT",2022,0.758,3,0
+"Portugal","PRT",2023,0.757,2,0
+"Portugal","PRT",2024,0.754,2,0
+"Portugal","PRT",2025,0.717,2,0
+"South Korea","KOR",2000,0.753,3,1
+"South Korea","KOR",2001,0.757,3,1
+"South Korea","KOR",2002,0.761,3,1
+"South Korea","KOR",2003,0.761,3,1
+"South Korea","KOR",2004,0.761,3,1
+"South Korea","KOR",2005,0.762,3,1
+"South Korea","KOR",2006,0.762,3,1
+"South Korea","KOR",2007,0.759,3,1
+"South Korea","KOR",2008,0.661,3,1
+"South Korea","KOR",2009,0.662,3,1
+"South Korea","KOR",2010,0.665,3,1
+"South Korea","KOR",2011,0.665,3,1
+"South Korea","KOR",2012,0.658,3,1
+"South Korea","KOR",2013,0.609,3,1
+"South Korea","KOR",2014,0.6,3,1
+"South Korea","KOR",2015,0.599,3,1
+"South Korea","KOR",2016,0.62,3,1
+"South Korea","KOR",2017,0.791,3,1
+"South Korea","KOR",2018,0.794,3,1
+"South Korea","KOR",2019,0.777,3,1
+"South Korea","KOR",2020,0.782,3,1
+"South Korea","KOR",2021,0.775,3,1
+"South Korea","KOR",2022,0.718,3,1
+"South Korea","KOR",2023,0.62,3,1
+"South Korea","KOR",2024,0.627,2,1
+"South Korea","KOR",2025,0.739,3,1
+"Taiwan","TWN",2000,0.674,3,1
+"Taiwan","TWN",2001,0.682,3,1
+"Taiwan","TWN",2002,0.687,3,1
+"Taiwan","TWN",2003,0.684,3,1
+"Taiwan","TWN",2004,0.677,3,1
+"Taiwan","TWN",2005,0.675,3,1
+"Taiwan","TWN",2006,0.679,3,1
+"Taiwan","TWN",2007,0.679,3,1
+"Taiwan","TWN",2008,0.685,3,1
+"Taiwan","TWN",2009,0.667,3,1
+"Taiwan","TWN",2010,0.668,3,1
+"Taiwan","TWN",2011,0.668,3,1
+"Taiwan","TWN",2012,0.676,3,1
+"Taiwan","TWN",2013,0.684,3,1
+"Taiwan","TWN",2014,0.685,3,1
+"Taiwan","TWN",2015,0.686,3,1
+"Taiwan","TWN",2016,0.727,3,1
+"Taiwan","TWN",2017,0.737,3,1
+"Taiwan","TWN",2018,0.739,3,1
+"Taiwan","TWN",2019,0.725,3,1
+"Taiwan","TWN",2020,0.719,3,1
+"Taiwan","TWN",2021,0.711,3,1
+"Taiwan","TWN",2022,0.729,3,1
+"Taiwan","TWN",2023,0.725,3,1
+"Taiwan","TWN",2024,0.707,3,1
+"Taiwan","TWN",2025,0.704,3,1
+"Canada","CAN",2000,0.756,3,1
+"Canada","CAN",2001,0.752,3,1
+"Canada","CAN",2002,0.746,3,1
+"Canada","CAN",2003,0.746,3,1
+"Canada","CAN",2004,0.751,3,1
+"Canada","CAN",2005,0.751,3,1
+"Canada","CAN",2006,0.757,3,1
+"Canada","CAN",2007,0.759,3,1
+"Canada","CAN",2008,0.753,3,1
+"Canada","CAN",2009,0.753,3,1
+"Canada","CAN",2010,0.755,3,1
+"Canada","CAN",2011,0.74,3,1
+"Canada","CAN",2012,0.738,3,1
+"Canada","CAN",2013,0.742,3,1
+"Canada","CAN",2014,0.742,3,1
+"Canada","CAN",2015,0.735,3,1
+"Canada","CAN",2016,0.762,3,1
+"Canada","CAN",2017,0.769,3,1
+"Canada","CAN",2018,0.763,3,1
+"Canada","CAN",2019,0.763,3,1
+"Canada","CAN",2020,0.745,2,1
+"Canada","CAN",2021,0.749,3,1
+"Canada","CAN",2022,0.745,2,1
+"Canada","CAN",2023,0.742,2,1
+"Canada","CAN",2024,0.744,2,1
+"Canada","CAN",2025,0.736,2,1
+"Australia","AUS",2000,0.847,3,1
+"Australia","AUS",2001,0.844,3,1
+"Australia","AUS",2002,0.838,3,1
+"Australia","AUS",2003,0.838,3,1
+"Australia","AUS",2004,0.838,3,1
+"Australia","AUS",2005,0.838,3,1
+"Australia","AUS",2006,0.838,3,1
+"Australia","AUS",2007,0.839,3,1
+"Australia","AUS",2008,0.849,3,1
+"Australia","AUS",2009,0.849,3,1
+"Australia","AUS",2010,0.856,3,1
+"Australia","AUS",2011,0.857,3,1
+"Australia","AUS",2012,0.858,3,1
+"Australia","AUS",2013,0.821,3,1
+"Australia","AUS",2014,0.815,3,1
+"Australia","AUS",2015,0.825,3,1
+"Australia","AUS",2016,0.833,3,1
+"Australia","AUS",2017,0.828,3,1
+"Australia","AUS",2018,0.817,3,1
+"Australia","AUS",2019,0.779,3,1
+"Australia","AUS",2020,0.79,3,1
+"Australia","AUS",2021,0.779,3,1
+"Australia","AUS",2022,0.794,3,1
+"Australia","AUS",2023,0.802,3,1
+"Australia","AUS",2024,0.796,3,1
+"Australia","AUS",2025,0.793,3,1
+"Botswana","BWA",2000,0.607,3,1
+"Botswana","BWA",2001,0.607,3,1
+"Botswana","BWA",2002,0.607,3,1
+"Botswana","BWA",2003,0.607,3,1
+"Botswana","BWA",2004,0.615,3,1
+"Botswana","BWA",2005,0.619,3,1
+"Botswana","BWA",2006,0.623,3,1
+"Botswana","BWA",2007,0.623,3,1
+"Botswana","BWA",2008,0.617,3,1
+"Botswana","BWA",2009,0.614,3,1
+"Botswana","BWA",2010,0.622,3,1
+"Botswana","BWA",2011,0.624,3,1
+"Botswana","BWA",2012,0.617,3,1
+"Botswana","BWA",2013,0.609,3,1
+"Botswana","BWA",2014,0.61,3,1
+"Botswana","BWA",2015,0.587,3,1
+"Botswana","BWA",2016,0.582,3,1
+"Botswana","BWA",2017,0.568,3,1
+"Botswana","BWA",2018,0.573,3,1
+"Botswana","BWA",2019,0.56,3,1
+"Botswana","BWA",2020,0.484,3,1
+"Botswana","BWA",2021,0.477,2,1
+"Botswana","BWA",2022,0.459,2,1
+"Botswana","BWA",2023,0.444,2,1
+"Botswana","BWA",2024,0.47,2,1
+"Botswana","BWA",2025,0.52,2,1
+"Chile","CHL",2000,0.81,3,0
+"Chile","CHL",2001,0.811,3,0
+"Chile","CHL",2002,0.817,3,0
+"Chile","CHL",2003,0.817,3,0
+"Chile","CHL",2004,0.817,3,0
+"Chile","CHL",2005,0.821,3,0
+"Chile","CHL",2006,0.839,3,0
+"Chile","CHL",2007,0.842,3,0
+"Chile","CHL",2008,0.841,3,0
+"Chile","CHL",2009,0.836,3,0
+"Chile","CHL",2010,0.837,3,0
+"Chile","CHL",2011,0.839,3,0
+"Chile","CHL",2012,0.844,3,0
+"Chile","CHL",2013,0.846,3,0
+"Chile","CHL",2014,0.85,3,0
+"Chile","CHL",2015,0.839,3,0
+"Chile","CHL",2016,0.839,3,0
+"Chile","CHL",2017,0.842,3,0
+"Chile","CHL",2018,0.803,3,0
+"Chile","CHL",2019,0.761,2,0
+"Chile","CHL",2020,0.766,2,0
+"Chile","CHL",2021,0.777,3,0
+"Chile","CHL",2022,0.776,3,0
+"Chile","CHL",2023,0.779,3,0
+"Chile","CHL",2024,0.786,3,0
+"Chile","CHL",2025,0.781,3,0
+"Costa Rica","CRI",2000,0.84,3,0
+"Costa Rica","CRI",2001,0.841,3,0
+"Costa Rica","CRI",2002,0.843,3,0
+"Costa Rica","CRI",2003,0.843,3,0
+"Costa Rica","CRI",2004,0.843,3,0
+"Costa Rica","CRI",2005,0.839,3,0
+"Costa Rica","CRI",2006,0.851,3,0
+"Costa Rica","CRI",2007,0.854,3,0
+"Costa Rica","CRI",2008,0.854,3,0
+"Costa Rica","CRI",2009,0.855,3,0
+"Costa Rica","CRI",2010,0.857,3,0
+"Costa Rica","CRI",2011,0.856,3,0
+"Costa Rica","CRI",2012,0.857,3,0
+"Costa Rica","CRI",2013,0.853,3,0
+"Costa Rica","CRI",2014,0.854,3,0
+"Costa Rica","CRI",2015,0.854,3,0
+"Costa Rica","CRI",2016,0.852,3,0
+"Costa Rica","CRI",2017,0.85,3,0
+"Costa Rica","CRI",2018,0.834,3,0
+"Costa Rica","CRI",2019,0.842,3,0
+"Costa Rica","CRI",2020,0.844,3,0
+"Costa Rica","CRI",2021,0.843,3,0
+"Costa Rica","CRI",2022,0.813,3,0
+"Costa Rica","CRI",2023,0.809,3,0
+"Costa Rica","CRI",2024,0.809,3,0
+"Costa Rica","CRI",2025,0.809,3,0
+"France","FRA",2000,0.798,3,1
+"France","FRA",2001,0.798,3,1
+"France","FRA",2002,0.801,3,1
+"France","FRA",2003,0.802,3,1
+"France","FRA",2004,0.802,3,1
+"France","FRA",2005,0.802,3,1
+"France","FRA",2006,0.802,3,1
+"France","FRA",2007,0.807,3,1
+"France","FRA",2008,0.816,3,1
+"France","FRA",2009,0.816,3,1
+"France","FRA",2010,0.816,3,1
+"France","FRA",2011,0.818,3,1
+"France","FRA",2012,0.82,3,1
+"France","FRA",2013,0.822,3,1
+"France","FRA",2014,0.821,3,1
+"France","FRA",2015,0.812,3,1
+"France","FRA",2016,0.812,3,1
+"France","FRA",2017,0.817,3,1
+"France","FRA",2018,0.802,3,1
+"France","FRA",2019,0.793,3,1
+"France","FRA",2020,0.789,3,1
+"France","FRA",2021,0.789,3,1
+"France","FRA",2022,0.807,3,1
+"France","FRA",2023,0.807,3,1
+"France","FRA",2024,0.8,3,1
+"France","FRA",2025,0.8,3,1
+"Germany","DEU",2000,0.86,3,0
+"Germany","DEU",2001,0.86,3,0
+"Germany","DEU",2002,0.859,3,0
+"Germany","DEU",2003,0.857,3,0
+"Germany","DEU",2004,0.857,3,0
+"Germany","DEU",2005,0.859,3,0
+"Germany","DEU",2006,0.864,3,0
+"Germany","DEU",2007,0.864,3,0
+"Germany","DEU",2008,0.864,3,0
+"Germany","DEU",2009,0.862,3,0
+"Germany","DEU",2010,0.862,3,0
+"Germany","DEU",2011,0.864,3,0
+"Germany","DEU",2012,0.863,3,0
+"Germany","DEU",2013,0.853,3,0
+"Germany","DEU",2014,0.845,3,0
+"Germany","DEU",2015,0.845,3,0
+"Germany","DEU",2016,0.848,3,0
+"Germany","DEU",2017,0.842,3,0
+"Germany","DEU",2018,0.834,3,0
+"Germany","DEU",2019,0.831,3,0
+"Germany","DEU",2020,0.821,3,0
+"Germany","DEU",2021,0.814,3,0
+"Germany","DEU",2022,0.806,3,0
+"Germany","DEU",2023,0.812,3,0
+"Germany","DEU",2024,0.778,3,0
+"Germany","DEU",2025,0.782,3,0
+"Ireland","IRL",2000,0.809,3,0
+"Ireland","IRL",2001,0.809,3,0
+"Ireland","IRL",2002,0.807,3,0
+"Ireland","IRL",2003,0.806,3,0
+"Ireland","IRL",2004,0.806,3,0
+"Ireland","IRL",2005,0.806,3,0
+"Ireland","IRL",2006,0.806,3,0
+"Ireland","IRL",2007,0.815,3,0
+"Ireland","IRL",2008,0.82,3,0
+"Ireland","IRL",2009,0.82,3,0
+"Ireland","IRL",2010,0.82,3,0
+"Ireland","IRL",2011,0.821,3,0
+"Ireland","IRL",2012,0.822,3,0
+"Ireland","IRL",2013,0.823,3,0
+"Ireland","IRL",2014,0.824,3,0
+"Ireland","IRL",2015,0.825,3,0
+"Ireland","IRL",2016,0.815,3,0
+"Ireland","IRL",2017,0.821,3,0
+"Ireland","IRL",2018,0.821,3,0
+"Ireland","IRL",2019,0.822,3,0
+"Ireland","IRL",2020,0.824,3,0
+"Ireland","IRL",2021,0.833,3,0
+"Ireland","IRL",2022,0.827,3,0
+"Ireland","IRL",2023,0.829,3,0
+"Ireland","IRL",2024,0.83,3,0
+"Ireland","IRL",2025,0.822,3,0
+"Italy","ITA",2000,0.756,3,0
+"Italy","ITA",2001,0.746,3,0
+"Italy","ITA",2002,0.751,3,0
+"Italy","ITA",2003,0.753,3,0
+"Italy","ITA",2004,0.753,3,0
+"Italy","ITA",2005,0.761,3,0
+"Italy","ITA",2006,0.775,3,0
+"Italy","ITA",2007,0.782,3,0
+"Italy","ITA",2008,0.768,3,0
+"Italy","ITA",2009,0.775,3,0
+"Italy","ITA",2010,0.775,3,0
+"Italy","ITA",2011,0.786,3,0
+"Italy","ITA",2012,0.793,3,0
+"Italy","ITA",2013,0.786,3,0
+"Italy","ITA",2014,0.786,3,0
+"Italy","ITA",2015,0.786,3,0
+"Italy","ITA",2016,0.791,3,0
+"Italy","ITA",2017,0.797,3,0
+"Italy","ITA",2018,0.787,3,0
+"Italy","ITA",2019,0.777,3,0
+"Italy","ITA",2020,0.774,3,0
+"Italy","ITA",2021,0.774,3,0
+"Italy","ITA",2022,0.763,3,0
+"Italy","ITA",2023,0.727,3,0
+"Italy","ITA",2024,0.687,3,0
+"Italy","ITA",2025,0.642,3,0
+"Netherlands","NLD",2000,0.808,3,0
+"Netherlands","NLD",2001,0.808,3,0
+"Netherlands","NLD",2002,0.803,3,0
+"Netherlands","NLD",2003,0.813,3,0
+"Netherlands","NLD",2004,0.813,3,0
+"Netherlands","NLD",2005,0.813,3,0
+"Netherlands","NLD",2006,0.817,3,0
+"Netherlands","NLD",2007,0.823,3,0
+"Netherlands","NLD",2008,0.823,3,0
+"Netherlands","NLD",2009,0.823,3,0
+"Netherlands","NLD",2010,0.828,3,0
+"Netherlands","NLD",2011,0.827,3,0
+"Netherlands","NLD",2012,0.825,3,0
+"Netherlands","NLD",2013,0.83,3,0
+"Netherlands","NLD",2014,0.831,3,0
+"Netherlands","NLD",2015,0.831,3,0
+"Netherlands","NLD",2016,0.831,3,0
+"Netherlands","NLD",2017,0.833,3,0
+"Netherlands","NLD",2018,0.83,3,0
+"Netherlands","NLD",2019,0.819,3,0
+"Netherlands","NLD",2020,0.813,3,0
+"Netherlands","NLD",2021,0.812,3,0
+"Netherlands","NLD",2022,0.798,3,0
+"Netherlands","NLD",2023,0.791,3,0
+"Netherlands","NLD",2024,0.766,3,0
+"Netherlands","NLD",2025,0.774,3,0
+"Spain","ESP",2000,0.817,3,0
+"Spain","ESP",2001,0.817,3,0
+"Spain","ESP",2002,0.817,3,0
+"Spain","ESP",2003,0.796,3,0
+"Spain","ESP",2004,0.808,3,0
+"Spain","ESP",2005,0.811,3,0
+"Spain","ESP",2006,0.812,3,0
+"Spain","ESP",2007,0.808,3,0
+"Spain","ESP",2008,0.819,3,0
+"Spain","ESP",2009,0.821,3,0
+"Spain","ESP",2010,0.825,3,0
+"Spain","ESP",2011,0.821,3,0
+"Spain","ESP",2012,0.799,3,0
+"Spain","ESP",2013,0.778,3,0
+"Spain","ESP",2014,0.774,3,0
+"Spain","ESP",2015,0.759,3,0
+"Spain","ESP",2016,0.766,3,0
+"Spain","ESP",2017,0.757,3,0
+"Spain","ESP",2018,0.776,3,0
+"Spain","ESP",2019,0.804,3,0
+"Spain","ESP",2020,0.786,3,0
+"Spain","ESP",2021,0.775,3,0
+"Spain","ESP",2022,0.782,3,0
+"Spain","ESP",2023,0.759,3,0
+"Spain","ESP",2024,0.743,3,0
+"Spain","ESP",2025,0.741,3,0
+"United Kingdom","GBR",2000,0.785,3,1
+"United Kingdom","GBR",2001,0.792,3,1
+"United Kingdom","GBR",2002,0.793,3,1
+"United Kingdom","GBR",2003,0.793,3,1
+"United Kingdom","GBR",2004,0.793,3,1
+"United Kingdom","GBR",2005,0.8,3,1
+"United Kingdom","GBR",2006,0.807,3,1
+"United Kingdom","GBR",2007,0.807,3,1
+"United Kingdom","GBR",2008,0.807,3,1
+"United Kingdom","GBR",2009,0.807,3,1
+"United Kingdom","GBR",2010,0.802,3,1
+"United Kingdom","GBR",2011,0.801,3,1
+"United Kingdom","GBR",2012,0.804,3,1
+"United Kingdom","GBR",2013,0.796,3,1
+"United Kingdom","GBR",2014,0.794,3,1
+"United Kingdom","GBR",2015,0.788,3,1
+"United Kingdom","GBR",2016,0.787,3,1
+"United Kingdom","GBR",2017,0.801,3,1
+"United Kingdom","GBR",2018,0.811,3,1
+"United Kingdom","GBR",2019,0.787,3,1
+"United Kingdom","GBR",2020,0.8,3,1
+"United Kingdom","GBR",2021,0.781,3,1
+"United Kingdom","GBR",2022,0.768,3,1
+"United Kingdom","GBR",2023,0.771,3,1
+"United Kingdom","GBR",2024,0.75,2,1
+"United Kingdom","GBR",2025,0.689,2,1
+"Uruguay","URY",2000,0.797,3,0
+"Uruguay","URY",2001,0.802,3,0
+"Uruguay","URY",2002,0.802,3,0
+"Uruguay","URY",2003,0.79,3,0
+"Uruguay","URY",2004,0.808,3,0
+"Uruguay","URY",2005,0.819,3,0
+"Uruguay","URY",2006,0.823,3,0
+"Uruguay","URY",2007,0.823,3,0
+"Uruguay","URY",2008,0.822,3,0
+"Uruguay","URY",2009,0.825,3,0
+"Uruguay","URY",2010,0.847,3,0
+"Uruguay","URY",2011,0.847,3,0
+"Uruguay","URY",2012,0.847,3,0
+"Uruguay","URY",2013,0.843,3,0
+"Uruguay","URY",2014,0.843,3,0
+"Uruguay","URY",2015,0.832,3,0
+"Uruguay","URY",2016,0.832,3,0
+"Uruguay","URY",2017,0.828,3,0
+"Uruguay","URY",2018,0.836,3,0
+"Uruguay","URY",2019,0.836,3,0
+"Uruguay","URY",2020,0.808,3,0
+"Uruguay","URY",2021,0.789,3,0
+"Uruguay","URY",2022,0.747,3,0
+"Uruguay","URY",2023,0.756,3,0
+"Uruguay","URY",2024,0.768,3,0
+"Uruguay","URY",2025,0.79,3,0
+"Trinidad and Tobago","TTO",2000,0.66,2,NA
+"Trinidad and Tobago","TTO",2001,0.633,2,NA
+"Trinidad and Tobago","TTO",2002,0.643,2,NA
+"Trinidad and Tobago","TTO",2003,0.662,2,NA
+"Trinidad and Tobago","TTO",2004,0.662,2,NA
+"Trinidad and Tobago","TTO",2005,0.662,3,NA
+"Trinidad and Tobago","TTO",2006,0.665,3,NA
+"Trinidad and Tobago","TTO",2007,0.666,3,NA
+"Trinidad and Tobago","TTO",2008,0.684,3,NA
+"Trinidad and Tobago","TTO",2009,0.684,3,NA
+"Trinidad and Tobago","TTO",2010,0.686,3,NA
+"Trinidad and Tobago","TTO",2011,0.687,3,NA
+"Trinidad and Tobago","TTO",2012,0.687,3,NA
+"Trinidad and Tobago","TTO",2013,0.665,3,NA
+"Trinidad and Tobago","TTO",2014,0.662,3,NA
+"Trinidad and Tobago","TTO",2015,0.676,3,NA
+"Trinidad and Tobago","TTO",2016,0.676,3,NA
+"Trinidad and Tobago","TTO",2017,0.676,3,NA
+"Trinidad and Tobago","TTO",2018,0.67,3,NA
+"Trinidad and Tobago","TTO",2019,0.676,3,NA
+"Trinidad and Tobago","TTO",2020,0.672,3,NA
+"Trinidad and Tobago","TTO",2021,0.672,2,NA
+"Trinidad and Tobago","TTO",2022,0.661,3,NA
+"Trinidad and Tobago","TTO",2023,0.661,3,NA
+"Trinidad and Tobago","TTO",2024,0.653,3,NA
+"Trinidad and Tobago","TTO",2025,0.668,3,NA
+"Austria","AUT",2000,0.782,3,0
+"Austria","AUT",2001,0.782,3,0
+"Austria","AUT",2002,0.782,3,0
+"Austria","AUT",2003,0.786,3,0
+"Austria","AUT",2004,0.785,3,0
+"Austria","AUT",2005,0.784,3,0
+"Austria","AUT",2006,0.788,3,0
+"Austria","AUT",2007,0.802,3,0
+"Austria","AUT",2008,0.802,3,0
+"Austria","AUT",2009,0.804,3,0
+"Austria","AUT",2010,0.803,3,0
+"Austria","AUT",2011,0.804,3,0
+"Austria","AUT",2012,0.803,3,0
+"Austria","AUT",2013,0.807,3,0
+"Austria","AUT",2014,0.805,3,0
+"Austria","AUT",2015,0.805,3,0
+"Austria","AUT",2016,0.78,3,0
+"Austria","AUT",2017,0.782,3,0
+"Austria","AUT",2018,0.776,3,0
+"Austria","AUT",2019,0.793,3,0
+"Austria","AUT",2020,0.786,3,0
+"Austria","AUT",2021,0.784,3,0
+"Austria","AUT",2022,0.762,3,0
+"Austria","AUT",2023,0.775,3,0
+"Austria","AUT",2024,0.762,3,0
+"Austria","AUT",2025,0.757,3,0
+"Belgium","BEL",2000,0.819,3,0
+"Belgium","BEL",2001,0.819,3,0
+"Belgium","BEL",2002,0.819,3,0
+"Belgium","BEL",2003,0.819,3,0
+"Belgium","BEL",2004,0.795,3,0
+"Belgium","BEL",2005,0.816,3,0
+"Belgium","BEL",2006,0.818,3,0
+"Belgium","BEL",2007,0.828,3,0
+"Belgium","BEL",2008,0.832,3,0
+"Belgium","BEL",2009,0.834,3,0
+"Belgium","BEL",2010,0.834,3,0
+"Belgium","BEL",2011,0.835,3,0
+"Belgium","BEL",2012,0.835,3,0
+"Belgium","BEL",2013,0.839,3,0
+"Belgium","BEL",2014,0.838,3,0
+"Belgium","BEL",2015,0.837,3,0
+"Belgium","BEL",2016,0.837,3,0
+"Belgium","BEL",2017,0.836,3,0
+"Belgium","BEL",2018,0.836,3,0
+"Belgium","BEL",2019,0.837,3,0
+"Belgium","BEL",2020,0.826,3,0
+"Belgium","BEL",2021,0.827,3,0
+"Belgium","BEL",2022,0.833,3,0
+"Belgium","BEL",2023,0.812,3,0
+"Belgium","BEL",2024,0.81,3,0
+"Belgium","BEL",2025,0.794,3,0
+"Cyprus","CYP",2000,0.668,2,NA
+"Cyprus","CYP",2001,0.678,2,NA
+"Cyprus","CYP",2002,0.684,2,NA
+"Cyprus","CYP",2003,0.668,2,NA
+"Cyprus","CYP",2004,0.704,3,NA
+"Cyprus","CYP",2005,0.704,3,NA
+"Cyprus","CYP",2006,0.713,3,NA
+"Cyprus","CYP",2007,0.724,3,NA
+"Cyprus","CYP",2008,0.723,3,NA
+"Cyprus","CYP",2009,0.722,3,NA
+"Cyprus","CYP",2010,0.734,3,NA
+"Cyprus","CYP",2011,0.734,3,NA
+"Cyprus","CYP",2012,0.733,3,NA
+"Cyprus","CYP",2013,0.732,3,NA
+"Cyprus","CYP",2014,0.733,3,NA
+"Cyprus","CYP",2015,0.737,3,NA
+"Cyprus","CYP",2016,0.739,3,NA
+"Cyprus","CYP",2017,0.731,3,NA
+"Cyprus","CYP",2018,0.722,3,NA
+"Cyprus","CYP",2019,0.71,3,NA
+"Cyprus","CYP",2020,0.691,3,NA
+"Cyprus","CYP",2021,0.653,3,NA
+"Cyprus","CYP",2022,0.645,3,NA
+"Cyprus","CYP",2023,0.643,3,NA
+"Cyprus","CYP",2024,0.653,3,NA
+"Cyprus","CYP",2025,0.664,3,NA
+"Czechia","CZE",2000,0.801,3,0
+"Czechia","CZE",2001,0.801,3,0
+"Czechia","CZE",2002,0.808,3,0
+"Czechia","CZE",2003,0.814,3,0
+"Czechia","CZE",2004,0.815,3,0
+"Czechia","CZE",2005,0.816,3,0
+"Czechia","CZE",2006,0.821,3,0
+"Czechia","CZE",2007,0.824,3,0
+"Czechia","CZE",2008,0.821,3,0
+"Czechia","CZE",2009,0.813,3,0
+"Czechia","CZE",2010,0.805,3,0
+"Czechia","CZE",2011,0.808,3,0
+"Czechia","CZE",2012,0.814,3,0
+"Czechia","CZE",2013,0.779,3,0
+"Czechia","CZE",2014,0.766,3,0
+"Czechia","CZE",2015,0.766,3,0
+"Czechia","CZE",2016,0.763,3,0
+"Czechia","CZE",2017,0.726,3,0
+"Czechia","CZE",2018,0.708,3,0
+"Czechia","CZE",2019,0.699,3,0
+"Czechia","CZE",2020,0.709,2,0
+"Czechia","CZE",2021,0.698,2,0
+"Czechia","CZE",2022,0.784,3,0
+"Czechia","CZE",2023,0.796,3,0
+"Czechia","CZE",2024,0.811,3,0
+"Czechia","CZE",2025,0.794,3,0
+"Denmark","DNK",2000,0.878,3,0
+"Denmark","DNK",2001,0.879,3,0
+"Denmark","DNK",2002,0.88,3,0
+"Denmark","DNK",2003,0.88,3,0
+"Denmark","DNK",2004,0.88,3,0
+"Denmark","DNK",2005,0.895,3,0
+"Denmark","DNK",2006,0.896,3,0
+"Denmark","DNK",2007,0.896,3,0
+"Denmark","DNK",2008,0.895,3,0
+"Denmark","DNK",2009,0.895,3,0
+"Denmark","DNK",2010,0.895,3,0
+"Denmark","DNK",2011,0.894,3,0
+"Denmark","DNK",2012,0.895,3,0
+"Denmark","DNK",2013,0.895,3,0
+"Denmark","DNK",2014,0.895,3,0
+"Denmark","DNK",2015,0.894,3,0
+"Denmark","DNK",2016,0.892,3,0
+"Denmark","DNK",2017,0.891,3,0
+"Denmark","DNK",2018,0.89,3,0
+"Denmark","DNK",2019,0.886,3,0
+"Denmark","DNK",2020,0.882,3,0
+"Denmark","DNK",2021,0.882,3,0
+"Denmark","DNK",2022,0.887,3,0
+"Denmark","DNK",2023,0.884,3,0
+"Denmark","DNK",2024,0.885,3,0
+"Denmark","DNK",2025,0.884,3,0
+"Estonia","EST",2000,0.808,3,0
+"Estonia","EST",2001,0.808,3,0
+"Estonia","EST",2002,0.811,3,0
+"Estonia","EST",2003,0.808,3,0
+"Estonia","EST",2004,0.811,3,0
+"Estonia","EST",2005,0.811,3,0
+"Estonia","EST",2006,0.811,3,0
+"Estonia","EST",2007,0.811,3,0
+"Estonia","EST",2008,0.811,3,0
+"Estonia","EST",2009,0.814,3,0
+"Estonia","EST",2010,0.829,3,0
+"Estonia","EST",2011,0.832,3,0
+"Estonia","EST",2012,0.832,3,0
+"Estonia","EST",2013,0.834,3,0
+"Estonia","EST",2014,0.838,3,0
+"Estonia","EST",2015,0.845,3,0
+"Estonia","EST",2016,0.859,3,0
+"Estonia","EST",2017,0.861,3,0
+"Estonia","EST",2018,0.863,3,0
+"Estonia","EST",2019,0.848,3,0
+"Estonia","EST",2020,0.842,3,0
+"Estonia","EST",2021,0.853,3,0
+"Estonia","EST",2022,0.853,3,0
+"Estonia","EST",2023,0.845,3,0
+"Estonia","EST",2024,0.848,3,0
+"Estonia","EST",2025,0.837,3,0
+"Finland","FIN",2000,0.834,3,0
+"Finland","FIN",2001,0.834,3,0
+"Finland","FIN",2002,0.834,3,0
+"Finland","FIN",2003,0.831,3,0
+"Finland","FIN",2004,0.83,3,0
+"Finland","FIN",2005,0.83,3,0
+"Finland","FIN",2006,0.842,3,0
+"Finland","FIN",2007,0.842,3,0
+"Finland","FIN",2008,0.842,3,0
+"Finland","FIN",2009,0.842,3,0
+"Finland","FIN",2010,0.842,3,0
+"Finland","FIN",2011,0.843,3,0
+"Finland","FIN",2012,0.844,3,0
+"Finland","FIN",2013,0.858,3,0
+"Finland","FIN",2014,0.858,3,0
+"Finland","FIN",2015,0.827,3,0
+"Finland","FIN",2016,0.827,3,0
+"Finland","FIN",2017,0.836,3,0
+"Finland","FIN",2018,0.849,3,0
+"Finland","FIN",2019,0.842,3,0
+"Finland","FIN",2020,0.844,3,0
+"Finland","FIN",2021,0.835,3,0
+"Finland","FIN",2022,0.827,3,0
+"Finland","FIN",2023,0.812,3,0
+"Finland","FIN",2024,0.782,3,0
+"Finland","FIN",2025,0.808,3,0
+"Greece","GRC",2000,0.798,3,1
+"Greece","GRC",2001,0.802,3,1
+"Greece","GRC",2002,0.802,3,1
+"Greece","GRC",2003,0.802,3,1
+"Greece","GRC",2004,0.803,3,1
+"Greece","GRC",2005,0.804,3,1
+"Greece","GRC",2006,0.803,3,1
+"Greece","GRC",2007,0.805,3,1
+"Greece","GRC",2008,0.811,3,1
+"Greece","GRC",2009,0.812,3,1
+"Greece","GRC",2010,0.812,3,1
+"Greece","GRC",2011,0.814,3,1
+"Greece","GRC",2012,0.81,3,1
+"Greece","GRC",2013,0.801,3,1
+"Greece","GRC",2014,0.804,3,1
+"Greece","GRC",2015,0.785,3,1
+"Greece","GRC",2016,0.776,3,1
+"Greece","GRC",2017,0.775,3,1
+"Greece","GRC",2018,0.767,3,1
+"Greece","GRC",2019,0.763,3,1
+"Greece","GRC",2020,0.669,2,1
+"Greece","GRC",2021,0.63,2,1
+"Greece","GRC",2022,0.607,2,1
+"Greece","GRC",2023,0.573,2,1
+"Greece","GRC",2024,0.565,2,1
+"Greece","GRC",2025,0.568,2,1
+"Iceland","ISL",2000,0.78,3,0
+"Iceland","ISL",2001,0.78,3,0
+"Iceland","ISL",2002,0.78,3,0
+"Iceland","ISL",2003,0.781,3,0
+"Iceland","ISL",2004,0.782,3,0
+"Iceland","ISL",2005,0.781,3,0
+"Iceland","ISL",2006,0.781,3,0
+"Iceland","ISL",2007,0.787,3,0
+"Iceland","ISL",2008,0.795,3,0
+"Iceland","ISL",2009,0.796,3,0
+"Iceland","ISL",2010,0.799,3,0
+"Iceland","ISL",2011,0.795,3,0
+"Iceland","ISL",2012,0.794,3,0
+"Iceland","ISL",2013,0.775,3,0
+"Iceland","ISL",2014,0.773,3,0
+"Iceland","ISL",2015,0.777,3,0
+"Iceland","ISL",2016,0.776,3,0
+"Iceland","ISL",2017,0.779,3,0
+"Iceland","ISL",2018,0.793,3,0
+"Iceland","ISL",2019,0.784,3,0
+"Iceland","ISL",2020,0.784,3,0
+"Iceland","ISL",2021,0.745,3,0
+"Iceland","ISL",2022,0.742,3,0
+"Iceland","ISL",2023,0.751,3,0
+"Iceland","ISL",2024,0.757,3,0
+"Iceland","ISL",2025,0.72,3,0
+"Israel","ISR",2000,0.693,3,0
+"Israel","ISR",2001,0.688,3,0
+"Israel","ISR",2002,0.689,3,0
+"Israel","ISR",2003,0.683,3,0
+"Israel","ISR",2004,0.683,3,0
+"Israel","ISR",2005,0.683,3,0
+"Israel","ISR",2006,0.687,3,0
+"Israel","ISR",2007,0.684,3,0
+"Israel","ISR",2008,0.684,3,0
+"Israel","ISR",2009,0.68,3,0
+"Israel","ISR",2010,0.675,3,0
+"Israel","ISR",2011,0.675,3,0
+"Israel","ISR",2012,0.675,3,0
+"Israel","ISR",2013,0.655,3,0
+"Israel","ISR",2014,0.654,3,0
+"Israel","ISR",2015,0.654,3,0
+"Israel","ISR",2016,0.646,3,0
+"Israel","ISR",2017,0.632,3,0
+"Israel","ISR",2018,0.626,3,0
+"Israel","ISR",2019,0.623,3,0
+"Israel","ISR",2020,0.639,3,0
+"Israel","ISR",2021,0.639,3,0
+"Israel","ISR",2022,0.64,3,0
+"Israel","ISR",2023,0.616,2,0
+"Israel","ISR",2024,0.597,2,0
+"Israel","ISR",2025,0.588,2,0
+"Lithuania","LTU",2000,0.759,3,0
+"Lithuania","LTU",2001,0.757,3,0
+"Lithuania","LTU",2002,0.757,3,0
+"Lithuania","LTU",2003,0.752,3,0
+"Lithuania","LTU",2004,0.759,3,0
+"Lithuania","LTU",2005,0.762,3,0
+"Lithuania","LTU",2006,0.761,3,0
+"Lithuania","LTU",2007,0.762,3,0
+"Lithuania","LTU",2008,0.765,3,0
+"Lithuania","LTU",2009,0.788,3,0
+"Lithuania","LTU",2010,0.794,3,0
+"Lithuania","LTU",2011,0.791,3,0
+"Lithuania","LTU",2012,0.783,3,0
+"Lithuania","LTU",2013,0.771,3,0
+"Lithuania","LTU",2014,0.773,3,0
+"Lithuania","LTU",2015,0.78,3,0
+"Lithuania","LTU",2016,0.772,2,0
+"Lithuania","LTU",2017,0.753,2,0
+"Lithuania","LTU",2018,0.754,2,0
+"Lithuania","LTU",2019,0.756,2,0
+"Lithuania","LTU",2020,0.745,2,0
+"Lithuania","LTU",2021,0.732,2,0
+"Lithuania","LTU",2022,0.734,2,0
+"Lithuania","LTU",2023,0.724,2,0
+"Lithuania","LTU",2024,0.732,2,0
+"Lithuania","LTU",2025,0.712,3,0
+"Luxembourg","LUX",2000,0.787,3,0
+"Luxembourg","LUX",2001,0.787,3,0
+"Luxembourg","LUX",2002,0.787,3,0
+"Luxembourg","LUX",2003,0.787,3,0
+"Luxembourg","LUX",2004,0.787,3,0
+"Luxembourg","LUX",2005,0.787,3,0
+"Luxembourg","LUX",2006,0.787,3,0
+"Luxembourg","LUX",2007,0.787,3,0
+"Luxembourg","LUX",2008,0.787,3,0
+"Luxembourg","LUX",2009,0.79,3,0
+"Luxembourg","LUX",2010,0.792,3,0
+"Luxembourg","LUX",2011,0.792,3,0
+"Luxembourg","LUX",2012,0.792,3,0
+"Luxembourg","LUX",2013,0.792,3,0
+"Luxembourg","LUX",2014,0.793,3,0
+"Luxembourg","LUX",2015,0.793,3,0
+"Luxembourg","LUX",2016,0.793,3,0
+"Luxembourg","LUX",2017,0.793,3,0
+"Luxembourg","LUX",2018,0.793,3,0
+"Luxembourg","LUX",2019,0.788,3,0
+"Luxembourg","LUX",2020,0.786,3,0
+"Luxembourg","LUX",2021,0.785,3,0
+"Luxembourg","LUX",2022,0.788,3,0
+"Luxembourg","LUX",2023,0.789,3,0
+"Luxembourg","LUX",2024,0.781,3,0
+"Luxembourg","LUX",2025,0.777,3,0
+"Mauritius","MUS",2000,0.641,3,0
+"Mauritius","MUS",2001,0.642,3,0
+"Mauritius","MUS",2002,0.648,3,0
+"Mauritius","MUS",2003,0.648,3,0
+"Mauritius","MUS",2004,0.648,3,0
+"Mauritius","MUS",2005,0.644,3,0
+"Mauritius","MUS",2006,0.645,3,0
+"Mauritius","MUS",2007,0.645,3,0
+"Mauritius","MUS",2008,0.641,3,0
+"Mauritius","MUS",2009,0.641,3,0
+"Mauritius","MUS",2010,0.655,3,0
+"Mauritius","MUS",2011,0.656,3,0
+"Mauritius","MUS",2012,0.656,3,0
+"Mauritius","MUS",2013,0.642,3,0
+"Mauritius","MUS",2014,0.617,3,0
+"Mauritius","MUS",2015,0.627,3,0
+"Mauritius","MUS",2016,0.62,3,0
+"Mauritius","MUS",2017,0.622,2,0
+"Mauritius","MUS",2018,0.631,2,0
+"Mauritius","MUS",2019,0.595,2,0
+"Mauritius","MUS",2020,0.451,2,0
+"Mauritius","MUS",2021,0.423,2,0
+"Mauritius","MUS",2022,0.373,2,0
+"Mauritius","MUS",2023,0.353,1,0
+"Mauritius","MUS",2024,0.371,1,0
+"Mauritius","MUS",2025,0.639,2,0
+"New Zealand","NZL",2000,0.827,3,0
+"New Zealand","NZL",2001,0.827,3,0
+"New Zealand","NZL",2002,0.826,3,0
+"New Zealand","NZL",2003,0.825,3,0
+"New Zealand","NZL",2004,0.825,3,0
+"New Zealand","NZL",2005,0.824,3,0
+"New Zealand","NZL",2006,0.822,3,0
+"New Zealand","NZL",2007,0.822,3,0
+"New Zealand","NZL",2008,0.825,3,0
+"New Zealand","NZL",2009,0.839,3,0
+"New Zealand","NZL",2010,0.839,3,0
+"New Zealand","NZL",2011,0.837,3,0
+"New Zealand","NZL",2012,0.84,3,0
+"New Zealand","NZL",2013,0.832,3,0
+"New Zealand","NZL",2014,0.831,3,0
+"New Zealand","NZL",2015,0.828,3,0
+"New Zealand","NZL",2016,0.828,3,0
+"New Zealand","NZL",2017,0.822,3,0
+"New Zealand","NZL",2018,0.833,3,0
+"New Zealand","NZL",2019,0.831,3,0
+"New Zealand","NZL",2020,0.826,3,0
+"New Zealand","NZL",2021,0.813,3,0
+"New Zealand","NZL",2022,0.822,3,0
+"New Zealand","NZL",2023,0.824,3,0
+"New Zealand","NZL",2024,0.811,3,0
+"New Zealand","NZL",2025,0.787,3,0
+"Norway","NOR",2000,0.857,3,0
+"Norway","NOR",2001,0.858,3,0
+"Norway","NOR",2002,0.86,3,0
+"Norway","NOR",2003,0.86,3,0
+"Norway","NOR",2004,0.86,3,0
+"Norway","NOR",2005,0.862,3,0
+"Norway","NOR",2006,0.864,3,0
+"Norway","NOR",2007,0.864,3,0
+"Norway","NOR",2008,0.864,3,0
+"Norway","NOR",2009,0.866,3,0
+"Norway","NOR",2010,0.869,3,0
+"Norway","NOR",2011,0.869,3,0
+"Norway","NOR",2012,0.869,3,0
+"Norway","NOR",2013,0.863,3,0
+"Norway","NOR",2014,0.866,3,0
+"Norway","NOR",2015,0.871,3,0
+"Norway","NOR",2016,0.859,3,0
+"Norway","NOR",2017,0.855,3,0
+"Norway","NOR",2018,0.847,3,0
+"Norway","NOR",2019,0.852,3,0
+"Norway","NOR",2020,0.84,3,0
+"Norway","NOR",2021,0.843,3,0
+"Norway","NOR",2022,0.842,3,0
+"Norway","NOR",2023,0.841,3,0
+"Norway","NOR",2024,0.847,3,0
+"Norway","NOR",2025,0.847,3,0
+"Slovakia","SVK",2000,0.75,3,0
+"Slovakia","SVK",2001,0.75,3,0
+"Slovakia","SVK",2002,0.748,3,0
+"Slovakia","SVK",2003,0.746,3,0
+"Slovakia","SVK",2004,0.748,3,0
+"Slovakia","SVK",2005,0.748,3,0
+"Slovakia","SVK",2006,0.723,3,0
+"Slovakia","SVK",2007,0.736,3,0
+"Slovakia","SVK",2008,0.735,3,0
+"Slovakia","SVK",2009,0.734,3,0
+"Slovakia","SVK",2010,0.752,3,0
+"Slovakia","SVK",2011,0.755,3,0
+"Slovakia","SVK",2012,0.739,3,0
+"Slovakia","SVK",2013,0.73,3,0
+"Slovakia","SVK",2014,0.726,3,0
+"Slovakia","SVK",2015,0.725,3,0
+"Slovakia","SVK",2016,0.726,3,0
+"Slovakia","SVK",2017,0.72,3,0
+"Slovakia","SVK",2018,0.698,3,0
+"Slovakia","SVK",2019,0.737,2,0
+"Slovakia","SVK",2020,0.757,3,0
+"Slovakia","SVK",2021,0.757,3,0
+"Slovakia","SVK",2022,0.76,3,0
+"Slovakia","SVK",2023,0.724,2,0
+"Slovakia","SVK",2024,0.59,2,0
+"Slovakia","SVK",2025,0.573,2,0
+"Slovenia","SVN",2000,0.749,3,0
+"Slovenia","SVN",2001,0.742,3,0
+"Slovenia","SVN",2002,0.756,3,0
+"Slovenia","SVN",2003,0.752,3,0
+"Slovenia","SVN",2004,0.735,3,0
+"Slovenia","SVN",2005,0.733,3,0
+"Slovenia","SVN",2006,0.734,3,0
+"Slovenia","SVN",2007,0.738,3,0
+"Slovenia","SVN",2008,0.737,3,0
+"Slovenia","SVN",2009,0.791,3,0
+"Slovenia","SVN",2010,0.796,3,0
+"Slovenia","SVN",2011,0.789,3,0
+"Slovenia","SVN",2012,0.768,3,0
+"Slovenia","SVN",2013,0.778,3,0
+"Slovenia","SVN",2014,0.794,3,0
+"Slovenia","SVN",2015,0.804,3,0
+"Slovenia","SVN",2016,0.795,3,0
+"Slovenia","SVN",2017,0.772,3,0
+"Slovenia","SVN",2018,0.759,3,0
+"Slovenia","SVN",2019,0.743,3,0
+"Slovenia","SVN",2020,0.665,3,0
+"Slovenia","SVN",2021,0.624,2,0
+"Slovenia","SVN",2022,0.728,3,0
+"Slovenia","SVN",2023,0.659,2,0
+"Slovenia","SVN",2024,0.63,2,0
+"Slovenia","SVN",2025,0.589,2,0
+"Hungary","HUN",2000,0.75,3,1
+"Hungary","HUN",2001,0.75,3,1
+"Hungary","HUN",2002,0.755,3,1
+"Hungary","HUN",2003,0.759,3,1
+"Hungary","HUN",2004,0.759,3,1
+"Hungary","HUN",2005,0.754,3,1
+"Hungary","HUN",2006,0.742,3,1
+"Hungary","HUN",2007,0.765,3,1
+"Hungary","HUN",2008,0.766,3,1
+"Hungary","HUN",2009,0.766,3,1
+"Hungary","HUN",2010,0.677,2,1
+"Hungary","HUN",2011,0.639,2,1
+"Hungary","HUN",2012,0.621,2,1
+"Hungary","HUN",2013,0.575,2,1
+"Hungary","HUN",2014,0.521,2,1
+"Hungary","HUN",2015,0.477,2,1
+"Hungary","HUN",2016,0.474,2,1
+"Hungary","HUN",2017,0.432,2,1
+"Hungary","HUN",2018,0.373,1,1
+"Hungary","HUN",2019,0.364,1,1
+"Hungary","HUN",2020,0.351,1,1
+"Hungary","HUN",2021,0.346,1,1
+"Hungary","HUN",2022,0.335,1,1
+"Hungary","HUN",2023,0.323,1,1
+"Hungary","HUN",2024,0.325,1,1
+"Hungary","HUN",2025,0.315,1,1
